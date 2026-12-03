@@ -4,8 +4,7 @@
 This project presents an interactive Sales Performance Dashboard developed using Microsoft Power BI. It helps analyze sales revenue, profit, customer demographics, product performance, and category performance.
 
 ## Dashboard Preview
-
-![Sales Dashboard](Sales_Dashboard.webp)
+![Sales Dashboard](Sales_Dashboard.webp.png)
 
 ## Key Performance Indicators (KPIs)
 
