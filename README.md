@@ -1,31 +1,41 @@
-# Power BI Sales Performance Dashboard
+# 📊 Sales Performance & Business Intelligence Dashboard
 
 ## Project Overview
-This project is an interactive Sales Performance Dashboard developed using Microsoft Power BI.
+This project presents an interactive Sales Performance Dashboard developed using Microsoft Power BI. It helps analyze sales revenue, profit, customer demographics, product performance, and category performance.
 
-The dashboard provides insights into sales performance, customer information, product performance, revenue and profit.
+## Dashboard Preview
+
+![Sales Dashboard](Sales_Dashboard.webp)
+
+## Key Performance Indicators (KPIs)
+
+| Metric | Value |
+|---|---:|
+| Total Customers | 2K |
+| Total Revenue | 960.29K |
+| Total Orders | 5K |
+| Total Profit | 266.45K |
 
 ## Dashboard Features
-- Total Customers
-- Total Orders
-- Total Revenue
-- Total Profit
-- Revenue by Date
-- Revenue by Product
-- Customer Count by Gender
+- Total Revenue by Date
+- Total Revenue by Product
 - Revenue by Category
-- Revenue by Product Name
-- Customer Age Analysis
+- Customer Analysis by Gender
+- Customer Age Distribution
+- Product and Sales Performance Analysis
 
 ## Tools & Technologies
-- Microsoft Power BI Desktop
-- Data Modelling
-- Data Relationships
+- Microsoft Power BI
 - Data Visualization
-- Interactive Charts and KPI Cards
+- Business Intelligence
+- Data Analysis
 
-## Project File
-Sales_Performance_Dashboard.pbix
+## Project Objective
+To transform sales data into meaningful business insights through interactive visualizations and KPI monitoring.
 
-## Purpose
-To analyse sales data and present meaningful business insights through an interactive dashboard.
+## Files Included
+- `Sales Performance & Business Intelligence Dashboard using Power BI.pbix`
+- `Sales_Dashboard.webp`
+
+## Author
+NGAB-design
